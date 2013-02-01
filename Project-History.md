@@ -1,0 +1,1 @@
+Chad woke up one morning and made the decision to write some Star Trek fan fiction. Somehow, that ended up as a bunch of puppet scripts and a wordpress installation. The rest is history.
