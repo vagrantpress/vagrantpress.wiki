@@ -92,17 +92,21 @@ In Apache 2.4.7, you may get a "403 Forbidden You don’t have permission to acc
 
 Go to /etc/apache2
 
+```
 sudo vi apache2.conf
+```
 
 Find this section:
 
+```
 <Directory />
      Options FollowSymLinks
      AllowOverride None
      Require all denied
 </Directory>
+```
 
-And change Require all granted
+And change the line "Require all denied" to "Require all granted"
 
 Save and restart Apache
 
