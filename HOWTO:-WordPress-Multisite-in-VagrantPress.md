@@ -90,7 +90,7 @@ At this point everything should be up and running - point a browser at ```http:/
 
 In Apache 2.4.7, you may get a "403 Forbidden You don’t have permission to access / on this server" when you try to go to localhost. If that is the case, then you will have to change your apache2.conf file.
 
-Go to /etc/apache2
+Go to /etc/apache2 and edit the apache2.conf file
 
 ```
 sudo vi apache2.conf
