@@ -85,3 +85,25 @@ sudo apachectl restart
 ```
 
 At this point everything should be up and running - point a browser at ```http://localhost/wp-admin/network/```, and log in, and you should see a fully working multisite WordPress with 2 sites.
+
+**If you get a 403 Forbidden error**
+
+In Apache 2.4.7, you may get a "403 Forbidden You don’t have permission to access / on this server" when you try to go to localhost. If that is the case, then you will have to change your apache2.conf file.
+
+Go to /etc/apache2
+
+sudo vi apache2.conf
+
+Find this section:
+
+<Directory />
+     Options FollowSymLinks
+     AllowOverride None
+     Require all denied
+</Directory>
+
+And change Require all granted
+
+Save and restart Apache
+
+(thanks to [http://nixmash.com/linux/changes-that-will-affect-you-in-apache-2-4-7/](http://nixmash.com/linux/changes-that-will-affect-you-in-apache-2-4-7/) for the hint on changes in Apache 2.4.7) 
