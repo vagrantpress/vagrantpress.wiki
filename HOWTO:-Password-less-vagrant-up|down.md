@@ -1,3 +1,13 @@
+## Option 1: Manually adding Vagrantpress entries to your hosts file
+
+Edit your hosts file and add
+
+    192.168.50.4 vagrantpress.dev
+    192.168.50.4 www.vagrantpress.dev
+
+
+## Option 2: Passwordless sudo for `VAGRANT_HOSTS_ADD` and `REMOVE`
+
 Open a terminal and type `sudo visudo` then add
 
     # Allow passwordless startup of Vagrant with vagrant-hostsupdater.
